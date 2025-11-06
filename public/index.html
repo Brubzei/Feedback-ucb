@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Enviar Feedback</title>
+</head>
+<body>
+  <h1>Enviar Feedback</h1>
+
+  <form action="/feedbacks/enviar" method="POST">
+    <label>Nome:</label><br>
+    <input type="text" name="nome" required><br><br>
+
+    <label>Comentário:</label><br>
+    <textarea name="comentario" rows="4" cols="40" required></textarea><br><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <br>
+  <a href="/feedbacks/lista">Ver feedbacks</a>
+</body>
+</html>
